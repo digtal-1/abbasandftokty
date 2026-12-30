@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>من عباس إلى فطوكتي ❤️ 2027</title>
+<style>
+:root{--night:#07102a;--wine:#6e1230;--red:#b51f3c;--gold:#f0c66b;--cream:#fff3dc}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden}
+body{background:radial-gradient(ellipse at 50% 110%,#4a1233 0,#132149 42%,var(--night) 78%);color:var(--cream);font-family:"Amiri","Noto Naskh Arabic","Geeza Pro",serif;line-height:1.9;text-align:center}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.scene{position:absolute;inset:0;display:flex;overflow-y:auto;overflow-x:hidden;padding:calc(58px + env(safe-area-inset-top)) 16px calc(86px + env(safe-area-inset-bottom));opacity:0;visibility:hidden;transform:scale(1.06);transition:opacity .9s,transform 1.2s,visibility .9s}
+.scene.on{opacity:1;visibility:visible;transform:none}
+.in{margin:auto;width:100%;max-width:520px;display:flex;flex-direction:column;align-items:center;gap:14px}
+h1,h2{font-weight:400;font-size:clamp(1.25rem,5.4vw,1.75rem)}
+.big{font-size:clamp(1.6rem,7.5vw,2.5rem);color:var(--gold);text-shadow:0 0 22px #f0c66b77}
+p{font-size:clamp(1.05rem,4.5vw,1.28rem)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;touch-action:manipulation}
+.btn{padding:8px 32px;border-radius:50px;border:1px solid var(--gold);background:linear-gradient(135deg,var(--red),var(--wine));font-size:1.15rem;box-shadow:0 0 24px #f0c66b66;transition:transform .25s}
+.btn:active{transform:scale(.93)}
+:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+.l{display:block;opacity:0;visibility:hidden}
+.show .l{animation:up 1.4s var(--d,0s) forwards}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;visibility:visible;transform:none}}
+.hide{display:none!important}
+.card{background:linear-gradient(#fff6e2,#f4dfb8);color:#4b1023;border-radius:6px;padding:18px;width:100%;box-shadow:0 14px 40px #0008,inset 0 0 0 1px #b98b3b}
+.pop{animation:up .7s both}
+.tree{width:min(100%,340px,44vh);min-width:260px;height:auto;flex:none;overflow:visible}
+.tree.deco{width:min(60vw,26vh);min-width:0}
+.tw{animation:tw 2.2s infinite alternate}
+@keyframes tw{to{opacity:.3}}
+.orn{cursor:pointer;transform-box:fill-box;transform-origin:center top;outline:none}
+.orn:focus-visible .b{stroke:#fff;stroke-width:3}
+.orn.shake{animation:sh .6s}
+.orn.opened{filter:brightness(1.6) drop-shadow(0 0 6px #ffd98a)}
+@keyframes sh{20%,60%{transform:rotate(16deg)}40%,80%{transform:rotate(-16deg)}}
+#modal{position:fixed;inset:0;z-index:4;display:flex;align-items:center;justify-content:center;padding:28px;background:#0309}
+#modal .card{max-width:360px}
+.env{position:relative;width:min(80vw,300px);height:190px;margin-top:40px;perspective:700px}
+.env>*{position:absolute}
+.back{inset:0;background:#5c0f27;border-radius:8px}
+.paper{left:8%;right:8%;top:14px;bottom:8px;background:var(--cream);z-index:1;transition:transform 1s .7s}
+.front{inset:0;z-index:2;background:linear-gradient(160deg,#a81c3a,var(--wine));clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.flap{top:0;left:0;right:0;height:62%;z-index:3;background:#bd2745;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s,z-index 0s .35s}
+.seal{left:calc(50% - 26px);top:88px;width:52px;height:52px;border-radius:50%;z-index:4;background:radial-gradient(circle at 35% 30%,#ffe7a8,#b98424);color:#7a1230;font-size:28px;line-height:50px;transition:opacity .4s}
+.env.open .flap{transform:rotateX(180deg);z-index:0}
+.env.open .paper{transform:translateY(-95px)}
+.env.open .seal{opacity:0}
+#letter p{margin-bottom:10px}
+.gifts{display:flex;gap:14px;justify-content:center;width:100%;margin-top:22px}
+.gift{position:relative;width:26%;max-width:96px;aspect-ratio:1}
+.box,.lid{position:absolute;display:block;background:linear-gradient(90deg,transparent 42%,var(--gold) 42% 58%,transparent 58%),var(--c)}
+.box{inset:26% 5% 0;border-radius:4px}
+.lid{left:0;right:0;top:10%;height:20%;border-radius:4px;filter:brightness(1.25);transition:transform .9s}
+.lid:before{content:"🎀";position:absolute;bottom:70%;left:0;right:0;font-size:1.5rem}
+.g0.open .lid{transform:translateY(-55px) rotate(-22deg)}
+.g1.open{animation:spin 1s}
+.g1.open .lid{transform:translateX(38px) translateY(-25px) rotate(200deg)}
+.g2.open{animation:hop 1s}
+.g2.open .lid{transform:translateY(-70px) scale(1.35) rotateX(360deg)}
+@keyframes spin{50%{transform:rotateY(360deg) scale(1.2)}}
+@keyframes hop{30%{transform:translateY(-30px) scale(.9,1.15)}60%{transform:scale(1.2,.8)}}
+.title{direction:ltr;font-family:"Snell Roundhand","Dancing Script",Georgia,serif;font-style:italic;font-size:clamp(2.1rem,11vw,3.6rem);line-height:1.3;color:var(--gold);text-shadow:0 0 14px #ffcf70,0 0 40px #ff5a6e88}
+.top{position:fixed;z-index:6;top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;display:flex;gap:8px;align-items:center}
+.top span{margin-inline-end:auto;direction:ltr;color:var(--gold);letter-spacing:2px}
+.ic{height:38px;min-width:38px;border-radius:30px;background:#ffffff1c;display:flex;align-items:center;justify-content:center;gap:3px}
+.ic i{width:3px;height:6px;background:var(--gold)}
+.playing i{animation:eq .7s infinite alternate}.playing i:nth-child(2){animation-delay:.25s}.playing i:nth-child(3){animation-delay:.45s}
+@keyframes eq{to{height:20px}}
+nav{position:fixed;z-index:6;bottom:calc(14px + env(safe-area-inset-bottom));left:16px;right:16px;display:flex;justify-content:space-between;max-width:520px;margin:auto}
+nav button{padding:4px 22px;border-radius:30px;background:#ffffff18;border:1px solid #f0c66b66}
+#toast{position:fixed;z-index:7;top:62px;left:20px;right:20px;font-size:1rem;pointer-events:none;text-shadow:0 0 6px #000}
+.lights{position:fixed;top:0;left:0;right:0;height:10px;background:radial-gradient(circle,#ffd47a 0 3px,#ffb34755 4px,transparent 7px) 0 0/34px 10px}
+@media(prefers-reduced-motion:reduce){.tw,.scene{animation:none;transform:none}}
+</style>
+</head>
+<body>
+<div class="lights tw"></div>
+
+<section class="scene"><div class="in show">
+ <svg class="tree deco" viewBox="0 0 300 370" aria-hidden="true"></svg>
+ <h1><span class="l">هناك حكاية صغيرة...</span><span class="l" style="--d:1.2s">بطلتها بنية أخذت قلبي كله.</span></h1>
+ <h2 class="big l" style="--d:2.8s">من عباس إلى فطوكتي ❤️</h2>
+ <button class="btn l" style="--d:3.8s" id="start">ابدئي حكايتنا</button>
+</div></section>
+
+<section class="scene"><div class="in">
+ <h2><span class="l">لو كانت عندي أمنية واحدة فقط في سنة 2027...</span><span class="l" style="--d:1.2s">تعرفين شنو راح أتمنى؟</span></h2>
+ <button class="btn" id="wishBtn">اكتشفي أمنيتي</button>
+ <div id="wish" class="hide">
+  <p><span class="l">ما أتمنى قصراً، ولا كنزاً، ولا ألف سنة من السعادة...</span><span class="l" style="--d:2s">أتمنى بس تبقين إنتِ وياي، لأن وجودج وحده يخلي كل سنة أجمل من اللي قبلها.</span></p>
+  <p class="big l" style="--d:4.5s">كل عام وإنتِ أمنيتي الحلوة ❤️</p>
+ </div>
+</div></section>
+
+<section class="scene"><div class="in">
+ <p>فطوكتي، اختاري كرة من الشجرة، وتمنّي أمنية بقلبج قبل ما تفتحينها...</p>
+ <svg class="tree" id="wishTree" viewBox="0 0 300 370"></svg>
+ <button class="btn hide" id="lastBtn">عندي أمنية أخيرة...</button>
+ <p id="last" class="big hide"><span class="l">أمنيتي الأخيرة مو مخبّاية بالشجرة...</span><span class="l" style="--d:1.5s">أمنيتي إنج تبقين وياي بكل السنين الجاية.</span></p>
+</div></section>
+
+<section class="scene"><div class="in">
+ <h2 class="big">وصلتج رسالة من المستقبل...</h2>
+ <div class="env" id="env"><div class="back"></div><div class="paper"></div><div class="front"></div><div class="flap"></div><div class="seal">♥</div></div>
+ <button class="btn" id="openL">افتحي رسالتج</button>
+ <article class="card hide" id="letter">
+  <p class="l">إلى فطوكتي، أغلى إنسانة على قلبي...</p>
+  <p class="l" style="--d:1.5s">ردت أشتريلج هدية، ودورت هواية، بس ما لكيت شي بالدنيا يشبهج أو يوصف شكد إنتِ غالية. فقررت أكتبلج من قلبي.</p>
+  <p class="l" style="--d:4.5s">قبلج كانت الأيام تمر وبس. ومن صرتي بحياتي، صار للصبح معنى، وصار عندي إنسانة أريد أحچيلها كل شي، حتى الأشياء الزغيرة اللي ما تهم أحد.</p>
+  <p class="l" style="--d:8s">أحب ضحكتج لأنها تنسيني تعبي. أحب زعلج لأن حتى بيه أشتاقلج. أحب اسمج لمن أگوله، وأحب نفسي أكثر لمن أكون وياج.</p>
+  <p class="l" style="--d:11.5s">ما أوعدج إن كل أيامنا راح تكون حلوة، بس أوعدج: بالأيام الصعبة ما أترك إيدج، وإذا تعبتي أكون راحتج، وإذا خفتي أكون أمانج، وإذا زعلنا أرجعلج، لأن إنتِ عندي أهم من أي زعل.</p>
+  <p class="l" style="--d:15.5s">أتخيلنا بعد سنين، گاعدين سوا نشرب چاي، ونتذكر هاي الرسالة ونضحك. وأباوعلج وأحس بنفس الدگة اللي حسيتها أول مرة.</p>
+  <p class="l" style="--d:19s">وإذا يوم شكيتي بنفسج، ارجعي اقري هذا السطر: إنتِ كافية، وإنتِ حلوة، وإنتِ أحسن شي صار إلي.</p>
+  <p class="l" style="--d:22s">2027، 2028، 2029... وكل السنين اللي بعدها، أريدها كلها وياج.</p>
+  <p class="l" style="--d:24.5s"><b>المشتاق إلج دائماً<br>عباس ❤️</b></p>
+ </article>
+</div></section>
+
+<section class="scene"><div class="in">
+ <svg viewBox="0 0 160 150" width="150" role="img" aria-label="بابا نويل">
+  <path d="M25 150Q30 92 80 92T135 150Z" fill="#a8162f"/>
+  <circle cx="80" cy="62" r="28" fill="#f1c3a3"/>
+  <path d="M50 66Q45 118 80 128Q115 118 110 66Q96 84 80 74Q64 84 50 66Z" fill="#fff8ee"/>
+  <path d="M70 80q10 8 20 0" stroke="#8d2a35" stroke-width="3" fill="none"/>
+  <path d="M50 46Q70-4 112 18L136 46Q116 34 108 46Z" fill="#b51f3c"/>
+  <rect x="47" y="39" width="66" height="13" rx="6" fill="#fff8ee"/><circle cx="136" cy="49" r="9" fill="#fff8ee"/>
+  <path d="M63 61q6-5 12 0M85 61q6-5 12 0" stroke="#40202a" stroke-width="3" fill="none"/>
+  <circle cx="80" cy="69" r="6" fill="#e39a86"/><rect x="73" y="132" width="14" height="14" fill="#f0c66b"/>
+ </svg>
+ <h2><span class="l">بابا نويل سألني شنو أجيب لفطوكتي؟</span><span class="l" style="--d:1.3s">بس آني قررت أخليها تختار بنفسها!</span></h2>
+ <div class="gifts">
+  <button class="gift g0" style="--c:#b51f3c" aria-label="الهدية الأولى"><span class="box"></span><span class="lid"></span></button>
+  <button class="gift g1" style="--c:#16604a" aria-label="الهدية الثانية"><span class="box"></span><span class="lid"></span></button>
+  <button class="gift g2" style="--c:#4b2a7a" aria-label="الهدية الثالثة"><span class="box"></span><span class="lid"></span></button>
+ </div>
+ <div class="card hide" id="giftMsg" aria-live="polite"></div>
+</div></section>
+
+<section class="scene"><div class="in" id="finale">
+ <svg viewBox="0 0 100 100" width="110" style="flex:none" aria-hidden="true">
+  <circle cx="50" cy="50" r="46" fill="#0b1433" stroke="#f0c66b" stroke-width="4"/>
+  <circle cx="50" cy="50" r="39" fill="none" stroke="#f0c66b" stroke-width="5" stroke-dasharray="1.2 19.22"/>
+  <path id="hh" d="M50 50V28" stroke="#fff3dc" stroke-width="4"/><path id="mh" d="M50 50V17" stroke="#f0c66b" stroke-width="2.5"/>
+  <circle cx="50" cy="50" r="4" fill="#f0c66b"/>
+ </svg>
+ <h2><span class="l" style="--d:.5s">انتهت سنة... وبدأت سنة جديدة،</span><span class="l" style="--d:2s">بس أكو شي أتمنى يبقى مثل ما هو للأبد.</span></h2>
+ <p class="l" style="--d:4.5s">فطوكتي...</p>
+ <p class="l" style="--d:6s">ما أعرف شنو مخبّيلنا المستقبل، ولا أعرف شكد سنة راح تمر علينا، بس أعرف إن كل سنة أتمنى أعيشها وإنتِ بيها.</p>
+ <p class="l" style="--d:9s">2027، 2028، وكل السنوات اللي بعدها...</p>
+ <p class="l" style="--d:11s">مو مهم شنو يتغير بالعالم، المهم نبقى عباس وفطوكتي، دائماً وأبداً.</p>
+ <div class="title l" style="--d:14s">Happy New Year 2027</div>
+ <p class="big l" style="--d:16s">من عباس إلى فطوكتي ❤️</p>
+ <p class="l" style="--d:17.5s">كل سنة وإنتِ أجمل أمنياتي.</p>
+ <p class="big l" style="--d:19s">عباس ♡ فطوكتي</p>
+ <button class="btn l" style="--d:20.5s" id="heartBtn">بقى سر أخير... اضغطي هنا ❤️</button>
+ <div class="card hide" id="promise">
+  <p class="l">حطي إيدج على قلبج هسه...</p>
+  <p class="l" style="--d:2s">حسيتي بدگته؟ آني عندي وحدة مثلها، وكل دگة بيها تگول: فطوكتي.</p>
+  <p class="l" style="--d:4.5s">وأول ما تخلصين، دزيلي كلمة وحدة بس... حتى أعرف إن هديتي وصلت لقلبج.</p>
+ </div>
+ <button class="btn l" style="--d:22s" id="replay">نعيد الحكاية ↻</button>
+</div></section>
+
+<div id="modal" class="hide" role="dialog" aria-modal="true"><div class="card pop"><p id="msg"></p><button class="btn" id="close" style="color:#fff3dc">خليتها بقلبي</button></div></div>
+<div class="top"><span id="num"></span><button class="ic" id="sfx" aria-label="المؤثرات الصوتية">🔔</button><button class="ic hide" id="music" aria-label="تشغيل أو إيقاف الأغنية"><i></i><i></i><i></i></button></div>
+<nav class="hide"><button id="prev">السابق</button><button id="next">التالي</button></nav>
+<div id="toast" aria-live="polite"></div>
+<canvas id="fx"></canvas>
+
+<script>
+/* 🎵 الأغنية: ضع ملف MP3 بجانب index.html، وغيّر الاسم هنا إذا كان مختلفاً */
+const CUSTOM_MUSIC_FILE = "song.mp3";
+
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const scenes=$$('.scene'), rnd=(a,b)=>a+Math.random()*(b-a);
+
+/* ---------- Sound effects (generated, no files needed) ---------- */
+let ac, sfxOn=true;
+function tone(f,t=0,d=.6,v=.06,type='sine'){
+ if(!sfxOn)return;
+ try{
+  ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+  if(ac.state!=='running')ac.resume();
+  const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;
+  o.type=type;o.frequency.value=f;
+  g.gain.setValueAtTime(.0001,s);g.gain.exponentialRampToValueAtTime(v,s+.02);g.gain.exponentialRampToValueAtTime(.0001,s+d);
+  o.connect(g);g.connect(ac.destination);o.start(s);o.stop(s+d);
+ }catch(e){}
+}
+const chime=notes=>notes.forEach((f,i)=>tone(f,i*.11,1));
+
+/* ---------- Music: starts on load, or on the very first touch ---------- */
+const song=new Audio(CUSTOM_MUSIC_FILE), mb=$('#music');
+song.loop=true;song.preload='auto';song.volume=.7;
+let broken=false, started=false, toastT;
+function toast(t){$('#toast').textContent=t;clearTimeout(toastT);toastT=setTimeout(()=>$('#toast').textContent='',3500)}
+const noSong=()=>{broken=true;mb.classList.remove('playing');toast('ما لكينا ملف الأغنية: '+CUSTOM_MUSIC_FILE)};
+song.onerror=noSong;
+const EVENTS=['pointerdown','pointerup','touchend','click','keydown'];
+song.onplay=()=>{
+ started=true;mb.classList.remove('hide');mb.classList.add('playing');
+ EVENTS.forEach(v=>removeEventListener(v,autoStart,true));
+};
+song.onpause=()=>mb.classList.remove('playing');
+function autoStart(e){
+ if(started||broken||(e&&e.target.closest&&e.target.closest('#music')))return;
+ song.play().catch(()=>{}); /* blocked: the next touch tries again */
+}
+EVENTS.forEach(v=>addEventListener(v,autoStart,true));
+autoStart();
+mb.onclick=()=>song.paused?song.play().catch(()=>{}):song.pause();
+$('#sfx').onclick=e=>{sfxOn=!sfxOn;e.currentTarget.textContent=sfxOn?'🔔':'🔕'};
+
+/* ---------- Scenes ---------- */
+let cur=0, busy=false;
+function go(n){
+ if(busy||n<0||n>5)return;
+ busy=true;setTimeout(()=>busy=false,1000);
+ scenes[cur].classList.remove('on');
+ scenes[cur].querySelector('.in').classList.remove('show');
+ cur=n;const s=scenes[n];
+ s.classList.add('on');s.scrollTop=0;
+ const box=s.querySelector('.in');void box.offsetWidth;box.classList.add('show');
+ $('#num').textContent='0'+(n+1)+' / 06';
+ $('nav').classList.toggle('hide',n===0);
+ $('#next').style.visibility=n===5?'hidden':'visible';
+ $('#modal').classList.add('hide');
+ if(n===5){
+  [$('#hh'),$('#mh')].forEach((h,i)=>h.animate&&h.animate([{transform:`rotate(${i?-360:-30}deg)`},{transform:'rotate(0deg)'}],{duration:3500,easing:'ease-out'}));
+  $$('#hh,#mh').forEach(h=>h.style.transformOrigin='50px 50px');
+  [523,523,523,784].forEach((f,i)=>tone(f,3+i*.5,1.2));
+ }
+}
+$('#start').onclick=()=>{if(busy)return;mb.classList.remove('hide');chime([523,659,784,1047,1319]);burst(innerWidth/2,innerHeight*.75,60);go(1)};
+$('#next').onclick=()=>go(cur+1);
+$('#prev').onclick=()=>go(cur-1);
+/* keep the newest finale line visible on small screens */
+$('#finale').addEventListener('animationstart',e=>{if(cur===5)e.target.scrollIntoView({block:'nearest',behavior:'smooth'})});
+
+/* ---------- Reveal helpers ---------- */
+function reveal(el,btn){btn.classList.add('hide');el.classList.remove('hide');el.classList.add('show');chime([659,880,1175]);setTimeout(()=>el.scrollIntoView({block:'nearest',behavior:'smooth'}),100)}
+$('#wishBtn').onclick=e=>reveal($('#wish'),e.target);
+$('#lastBtn').onclick=e=>reveal($('#last'),e.target);
+$('#heartBtn').onclick=e=>{reveal($('#promise'),e.target);burst(innerWidth/2,innerHeight/2,90,true)};
+
+/* ---------- Trees and ornaments ---------- */
+const wishes=["أتمنى ما يجي يوم وأشوفج حزينة.","أتمنى كل أحلامج تصير حقيقة، وآني أول واحد يصفگلج.","أتمنى أكون سبب ابتسامتج بكل صباح.","أتمنى نبقى سوا مهما تغيرت السنين.","أتمنى تكون 2027 بداية أجمل حكاية إلنا.","أتمنى تشوفين نفسج بعيوني، حتى تعرفين شكد إنتِ حلوة.","أتمنى تبقى ضحكتج أجمل شي بحياتي.","أتمنى ما تكون إلنا نهاية للحكايات الحلوة."];
+const star=(x,y,r,f)=>`<path class="b" fill="${f}" d="M${x} ${y-r}l${r*.3} ${r*.65} ${r*.7} ${r*.1}-${r*.5} ${r*.5} ${r*.15} ${r*.75}-${r*.65}-${r*.4}-${r*.65} ${r*.4} ${r*.15}-${r*.75}-${r*.5}-${r*.5} ${r*.7}-${r*.1}z"/>`;
+function tree(svg,click){
+ let h='<rect x="134" y="320" width="32" height="42" fill="#4a2a1c"/><path d="M150 30L215 130H185L250 225H215L290 335Q150 365 10 335L85 225H50L115 130H85Z" fill="#0f4a39" stroke="#1d7256" stroke-width="3" stroke-linejoin="round"/><path d="M118 112Q150 135 190 112M82 208Q150 245 225 205M45 308Q150 355 262 300" fill="none" stroke="#f0c66b" stroke-width="1.5" opacity=".6"/>';
+ for(let i=0;i<26;i++){const y=rnd(80,325),w=(y-30)*.36;h+=`<circle class="tw" style="animation-delay:-${rnd(0,3)}s" cx="${rnd(150-w,150+w)}" cy="${y}" r="2.5" fill="#ffe3a0"/>`}
+ h+=star(150,28,22,'#ffd66e');
+ [[150,88],[126,150],[180,170],[105,210],[157,230],[212,268],[80,292],[148,304]].forEach(([x,y],i)=>{
+  const c=['#d0243f','#eab54a'][i%2];
+  h+=`<g class="orn" data-i="${i}" ${click?`role="button" tabindex="0" aria-label="أمنية ${i+1}"`:''}><circle cx="${x}" cy="${y}" r="20" fill="transparent"/>`+(i===4||i===7?star(x,y,16,'#ffe08a'):`<rect x="${x-4}" y="${y-17}" width="8" height="6" fill="#c9a04e"/><circle class="b" cx="${x}" cy="${y}" r="13" fill="${c}"/><circle cx="${x-4}" cy="${y-4}" r="3.5" fill="#fff" opacity=".65"/>`)+'</g>';
+ });
+ svg.innerHTML=h;
+}
+$$('.tree').forEach(t=>tree(t,t.id==='wishTree'));
+const opened=new Set();let opening=false;
+function openOrn(g){
+ if(opening)return;opening=true;
+ const i=+g.dataset.i;g.classList.remove('shake');void g.getBoundingClientRect();g.classList.add('shake','opened');
+ tone(1200,0,.2);tone(900,.25,.2);
+ setTimeout(()=>{
+  opening=false;if(cur!==2)return;
+  const r=g.getBoundingClientRect();burst(r.x+r.width/2,r.y+r.height/2,36);chime([880,1319,1760]);
+  $('#msg').textContent=wishes[i];$('#modal').classList.remove('hide');$('#close').focus();
+  opened.add(i);
+  if(opened.size>=4&&$('#last').classList.contains('hide'))$('#lastBtn').classList.remove('hide');
+ },600);
+}
+$$('#wishTree .orn').forEach(g=>{g.onclick=()=>openOrn(g);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openOrn(g)}}});
+$('#close').onclick=()=>$('#modal').classList.add('hide');
+
+/* ---------- Letter ---------- */
+let letterT;
+$('#openL').onclick=e=>{
+ e.target.classList.add('hide');$('#env').classList.add('open');
+ [300,370,450,520].forEach((f,i)=>tone(f,i*.07,.15,.03,'triangle'));
+ letterT=setTimeout(()=>{$('#env').classList.add('hide');reveal($('#letter'),e.target)},1900);
+};
+/* follow the letter lines as they appear */
+$('#letter').addEventListener('animationstart',e=>e.target.scrollIntoView({block:'nearest',behavior:'smooth'}));
+
+/* ---------- Gifts ---------- */
+const gifts=["أحلى هدية بالدنيا مو شي ينشرى...<br>أحلى هدية هي وجودج بحياتي.","هديتج الثانية قلبي كله...<br>ما يترجع ولا يتبدل، صار إلج.","وهديتي الأخيرة إلج...<br>وعد مني أبقى أختارج كل يوم، بكل سنة، وبكل ظرف."];
+$$('.gift').forEach((b,i)=>b.onclick=()=>{
+ b.classList.remove('open');void b.offsetWidth;b.classList.add('open');
+ chime([[523,784,1047],[1047,880,1175,1568],[392,494,587,784,988]][i]);
+ const r=b.getBoundingClientRect();burst(r.x+r.width/2,r.y+10,30+i*15);
+ const m=$('#giftMsg');m.innerHTML='<p>'+gifts[i]+'</p>';m.classList.remove('hide','pop');void m.offsetWidth;m.classList.add('pop');
+ m.scrollIntoView({block:'nearest',behavior:'smooth'});
+});
+
+/* ---------- Replay (the song keeps playing) ---------- */
+$('#replay').onclick=()=>{
+ clearTimeout(letterT);opened.clear();
+ $$('#wish,#last,#letter,#giftMsg,#lastBtn,#promise').forEach(x=>{x.classList.add('hide');x.classList.remove('show')});
+ $$('#wishBtn,#openL,#env,#heartBtn').forEach(x=>x.classList.remove('hide'));
+ $$('.open').forEach(x=>x.classList.remove('open'));
+ $$('.opened').forEach(x=>x.classList.remove('opened','shake'));
+ go(0);
+};
+
+/* ---------- Snow, sparkles, fireworks (one light canvas) ---------- */
+const cv=$('#fx'),c=cv.getContext('2d'),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,parts=[],lastFw=0;
+function size(){const d=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0)}
+addEventListener('resize',size);size();
+const snow=Array.from({length:calm?20:60},()=>({x:Math.random(),y:Math.random(),r:rnd(.8,2.8),s:rnd(.0003,.0012)}));
+function burst(x,y,n,shapes){
+ const col=['#ffd66e','#ff6f87','#fff3dc'][Math.random()*3|0];
+ for(let i=0;i<n&&parts.length<320;i++){const a=rnd(0,6.28),v=rnd(.5,3.6);parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:1,col,ch:shapes&&i%8===0?(i%16?'★':'♥'):''})}
+}
+function frame(t){
+ c.clearRect(0,0,W,H);
+ c.fillStyle='#fff';c.globalAlpha=.7;
+ snow.forEach(f=>{f.y=(f.y+f.s)%1;c.beginPath();c.arc(f.x*W+Math.sin(t/900+f.r*9)*9,f.y*H,f.r,0,7);c.fill()});
+ if(!calm&&(cur===1||cur===5)&&t-lastFw>(cur===5?1100:2600)){
+  lastFw=t;burst(rnd(W*.1,W*.9),rnd(H*.08,H*.35),cur===5?55:26,cur===5);
+  tone(rnd(90,140),0,.5,.04,'triangle');
+ }
+ parts=parts.filter(p=>p.life>0);
+ parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.vx*=.985;p.life-=.014;c.globalAlpha=Math.max(p.life,0);c.fillStyle=p.col;if(p.ch){c.font='16px serif';c.fillText(p.ch,p.x,p.y)}else c.fillRect(p.x,p.y,2.5,2.5)});
+ c.globalAlpha=1;requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+scenes[0].classList.add('on');$('#num').textContent='01 / 06';
+</script>
+</body>
+</html>
